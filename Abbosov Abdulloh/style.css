@@ -1,0 +1,55 @@
+.cantiner1{
+    height:560px ;
+    width: 960px;
+    background: url(fon.jpg);
+    
+}
+.navbar{
+    display: flex;
+}
+.box1{
+    display: flex;
+    list-style: none;
+    padding-top: 15px;
+}
+.box1 a{
+    color: black;
+    padding-left: 50px;
+    text-decoration: none;
+    
+
+}
+.box1 a:hover{
+    color: gray;
+    cursor: pointer;
+
+}
+.box2{
+    padding-top: 29px;
+    padding-left: 89px;
+    color: aliceblue;
+}
+.box2:hover{
+    color: gray;
+    cursor: pointer;
+
+}
+.box3{
+    padding-top: 328px;
+    padding-left: 382px;
+    font-size: 25px;
+    
+}
+.box3 a:hover{
+    cursor: pointer;
+    text-decoration: underline;
+    
+}
+.cantiner2{
+    height:560px ;
+    width: 973px;
+    background: url(fon2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+   
+}
